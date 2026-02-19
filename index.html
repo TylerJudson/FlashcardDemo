@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Code Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1><span>Claude Code</span> Flashcards</h1>
+
+    <!-- Card display -->
+    <div class="card-container" id="card-container">
+      <div class="card" id="card">
+        <div class="card-inner" id="card-inner">
+          <div class="card-front" id="card-front">
+            <p></p>
+          </div>
+          <div class="card-back" id="card-back">
+            <p></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Empty state -->
+    <div class="empty-state" id="empty-state" hidden>
+      <p>No cards yet. Click <strong>Add</strong> to create your first card!</p>
+    </div>
+
+    <!-- Card counter -->
+    <p class="card-counter" id="card-counter"></p>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="prev-btn" class="btn" title="Previous (Left Arrow)">&larr; Prev</button>
+      <button id="delete-btn" class="btn btn-danger" title="Delete Card">Delete</button>
+      <button id="add-btn" class="btn btn-primary" title="Add Card">+ Add</button>
+      <button id="next-btn" class="btn" title="Next (Right Arrow)">Next &rarr;</button>
+    </div>
+
+    <p class="hint">Click card to flip &middot; Use arrow keys to navigate &middot; Space to flip</p>
+  </div>
+
+  <!-- Add card modal -->
+  <div class="modal-overlay" id="modal-overlay" hidden>
+    <div class="modal">
+      <h2>Add New Card</h2>
+      <label for="front-input">Front (Question)</label>
+      <textarea id="front-input" rows="3" placeholder="Enter the question..."></textarea>
+      <label for="back-input">Back (Answer)</label>
+      <textarea id="back-input" rows="3" placeholder="Enter the answer..."></textarea>
+      <div class="modal-actions">
+        <button id="cancel-btn" class="btn">Cancel</button>
+        <button id="save-btn" class="btn btn-primary">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
