@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+        "Bash(npx jest:*)",
+        "Bash(npm install)",
+        "Bash(git status*)",
+        "Bash(git diff*)",
+        "Bash(git log*)",
+        "Bash(ls *)",
+        "Bash(cat *)",
+        "Bash(npm install)"
+    ]
+  }
+}
